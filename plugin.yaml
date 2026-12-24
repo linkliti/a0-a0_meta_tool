@@ -1,0 +1,4 @@
+name: "a0_meta_tool"
+title: "A0 Meta Tool"
+description: "Makes the chat model call one tool named a0 on every turn, runs the tool that call names, and sends each turn's thinking back on later requests when the chat model sets a0_reuse_reasoning to true."
+version: "1.0.0"
